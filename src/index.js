@@ -4,6 +4,9 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+// Thiết lập lớp font mặc định cho body (đã cấu hình trong Tailwind)
+document.documentElement.classList.add('font-body');
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
