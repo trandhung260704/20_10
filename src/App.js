@@ -3,26 +3,7 @@ import { useState, useEffect } from 'react';
 import confetti from 'canvas-confetti';
 
 const HEART_MESSAGES = [
-  'Chúc mừng 20/10!',
-  'Xinh đẹp nhất!',
-  'Hạnh phúc trọn vẹn!',
-  'Luôn tỏa sáng!',
-  'Rạng rỡ như hoa!',
-  'Được yêu thương!',
-  'Mạnh mẽ & dịu dàng!',
-  'Thành công & hạnh phúc!',
-  'Bình an & may mắn!',
-  'Tự tin & tỏa sáng!',
-  'Happy 20/10!',
-  'Tuyệt vời nhất!',
-  'Đẹp như thiên thần!',
-  'Luôn mỉm cười!',
-  'Tràn đầy năng lượng!',
-  'Thành công vượt trội!',
-  'Hạnh phúc viên mãn!',
-  'Tỏa sáng rực rỡ!',
-  'Được trân trọng!',
-  'Luôn bình an!'
+
 ];
 
 function MagicalGarden() {
@@ -307,7 +288,7 @@ function Scene() {
       {stage === 'idle' && (
         <div className="text-center">
           <GiftBox onOpen={startOpen} />
-          <div className="mt-6 text-gray-600">Bạn có một món quà 20/10! Nhấn để mở.</div>
+          <div className="mt-6 text-gray-600">Bạn có một món quà ! Nhấn để mở.</div>
         </div>
       )}
 
@@ -329,7 +310,7 @@ function Scene() {
           <HeartRain />
           <div className="absolute inset-0 flex items-center justify-center z-30">
             <div className="relative flex flex-col items-center text-center px-4">
-              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-white/95 mb-8">CHÚC MỪNG NGÀY PHỤ NỮ VIỆT NAM 20/10</h1>
+              <h1 className="font-display text-3xl sm:text-4xl md:text-5xl text-white/95 mb-8">Tặng baby 1 đóa hoa nè !!!</h1>
             </div>
           </div>
         </div>
